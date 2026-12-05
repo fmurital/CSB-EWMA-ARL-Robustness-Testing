@@ -1,0 +1,3 @@
+# February 2026 robustness analysis
+
+The original script is preserved at [its original path](../CSB-EWMA%20ARL%E2%82%81%20Robustness%20Testing.R) and archived here as a copy. It uses constant ±L, 18 parameter pairs, 10 streams, p0=.5, 50,000 replications, four continuous distributions, and a cap of 1,000. Normal/uniform generate positive shifts; Laplace/exponential generate reflected shifts. At p0=.5 the symmetric two-sided chart has the same run-length distribution under reflection. The nominal .50 endpoint is clipped to .99 or its reflection. Display tables are rounded. The CV code summarizes variation across parameter pairs within distributions. Raw historical output CSVs have not been recovered in this repository. No rerun was performed.
